@@ -196,3 +196,18 @@ Developed as a collaborative academic project by a team of three members.
 
 
 DebateAI ΓÇö Multi-Agent Reasoning with Evidence-Based Verification.
+
+## Team Contributions & Acknowledgements
+
+DebateAI was developed collaboratively by a team of three members, with each member contributing to different components of the application.
+
+### My Contribution – Guardrails, Judge, UI, and Integration
+
+My primary responsibilities included:
+
+- **Guardrails:** Implemented input and output guardrails to improve application safety and protect the workflow against prompt injection attempts.
+- **Judge:** Developed the Judge component to evaluate the debate and generate a final assessment.
+- **User Interface:** Designed and developed the Streamlit interface through which users can enter debate topics and view the results.
+- **Integration:** Integrated the debate-generation agents, RAG-based evidence-checking pipeline, Judge component, and Streamlit UI into a unified application.
+
+This project involved collaborative development, integration, and testing, with contributions from all three team members.
